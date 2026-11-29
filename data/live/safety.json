@@ -1,13 +1,13 @@
 {
- "fetched_at": "2026-11-28T18:15:15+00:00",
+ "fetched_at": "2026-11-29T18:42:28+00:00",
  "lookback_days": 90,
  "neighborhoods": {
   "Five Points": {
    "safety_index": 68,
-   "weighted_density": 32.71,
-   "incidents": 98,
+   "weighted_density": 33.66,
+   "incidents": 99,
    "by_type": {
-    "CRIMES AGAINST PERSONS": 11,
+    "CRIMES AGAINST PERSONS": 12,
     "CRIMES AGAINST SOCIETY": 22,
     "CRIMES AGAINST PROPERTY": 40,
     "UNCLASSIFIED": 25
@@ -22,72 +22,72 @@
      11
     ],
     [
+     "SIMPLE ASSAULT",
+     10
+    ],
+    [
      "TRAFFIC",
      10
     ],
     [
      "ALL OTHER OFFENSES",
      10
-    ],
-    [
-     "SIMPLE ASSAULT",
-     9
     ]
    ],
    "source": "raleigh_pd",
    "scope": "1 mi radius",
-   "jev_state": "Five Points (1 mi radius), last 90 days: 98 reported incidents \u2014 11 against persons, 40 property, 22 society. Most common: Fraud 16, Humane 11, Traffic 10, All Other Offenses 10, Simple Assault 9. Severity-weighted density 32.71/sq mi."
+   "jev_state": "Five Points (1 mi radius), last 90 days: 99 reported incidents \u2014 12 against persons, 40 property, 22 society. Most common: Fraud 16, Humane 11, Simple Assault 10, Traffic 10, All Other Offenses 10. Severity-weighted density 33.66/sq mi."
   },
   "Oakwood": {
    "safety_index": 47,
-   "weighted_density": 362.24,
-   "incidents": 996,
+   "weighted_density": 360.01,
+   "incidents": 993,
    "by_type": {
-    "CRIMES AGAINST PERSONS": 190,
-    "CRIMES AGAINST SOCIETY": 428,
+    "CRIMES AGAINST SOCIETY": 429,
     "CRIMES AGAINST PROPERTY": 282,
-    "UNCLASSIFIED": 96
+    "CRIMES AGAINST PERSONS": 188,
+    "UNCLASSIFIED": 94
    },
    "top_categories": [
     [
      "DRUGS",
-     138
+     136
     ],
     [
      "SIMPLE ASSAULT",
-     132
+     131
     ],
     [
      "LARCENY",
-     103
+     104
     ],
     [
      "ALL OTHER OFFENSES",
-     97
+     98
     ],
     [
      "DRUG VIOLATIONS",
-     81
+     80
     ]
    ],
    "source": "raleigh_pd",
    "scope": "1 mi radius",
-   "jev_state": "Oakwood (1 mi radius), last 90 days: 996 reported incidents \u2014 190 against persons, 282 property, 428 society. Most common: Drugs 138, Simple Assault 132, Larceny 103, All Other Offenses 97, Drug Violations 81. Severity-weighted density 362.24/sq mi."
+   "jev_state": "Oakwood (1 mi radius), last 90 days: 993 reported incidents \u2014 188 against persons, 282 property, 429 society. Most common: Drugs 136, Simple Assault 131, Larceny 104, All Other Offenses 98, Drug Violations 80. Severity-weighted density 360.01/sq mi."
   },
   "North Hills": {
    "safety_index": 64,
-   "weighted_density": 50.93,
-   "incidents": 147,
+   "weighted_density": 51.73,
+   "incidents": 148,
    "by_type": {
-    "CRIMES AGAINST PROPERTY": 96,
-    "UNCLASSIFIED": 24,
-    "CRIMES AGAINST SOCIETY": 14,
-    "CRIMES AGAINST PERSONS": 13
+    "CRIMES AGAINST PROPERTY": 95,
+    "CRIMES AGAINST SOCIETY": 15,
+    "CRIMES AGAINST PERSONS": 14,
+    "UNCLASSIFIED": 24
    },
    "top_categories": [
     [
      "LARCENY",
-     58
+     57
     ],
     [
      "FRAUD",
@@ -95,7 +95,7 @@
     ],
     [
      "ALL OTHER OFFENSES",
-     13
+     14
     ],
     [
      "HUMANE",
@@ -108,30 +108,30 @@
    ],
    "source": "raleigh_pd",
    "scope": "1 mi radius",
-   "jev_state": "North Hills (1 mi radius), last 90 days: 147 reported incidents \u2014 13 against persons, 96 property, 14 society. Most common: Larceny 58, Fraud 21, All Other Offenses 13, Humane 11, Vandalism 8. Severity-weighted density 50.93/sq mi."
+   "jev_state": "North Hills (1 mi radius), last 90 days: 148 reported incidents \u2014 14 against persons, 95 property, 15 society. Most common: Larceny 57, Fraud 21, All Other Offenses 14, Humane 11, Vandalism 8. Severity-weighted density 51.73/sq mi."
   },
   "Brier Creek": {
    "safety_index": 58,
-   "weighted_density": 100.59,
+   "weighted_density": 101.06,
    "incidents": 288,
    "by_type": {
-    "CRIMES AGAINST PROPERTY": 201,
-    "UNCLASSIFIED": 26,
-    "CRIMES AGAINST SOCIETY": 35,
-    "CRIMES AGAINST PERSONS": 26
+    "CRIMES AGAINST PERSONS": 27,
+    "UNCLASSIFIED": 28,
+    "CRIMES AGAINST PROPERTY": 198,
+    "CRIMES AGAINST SOCIETY": 35
    },
    "top_categories": [
     [
      "LARCENY",
-     132
-    ],
-    [
-     "LARCENY FROM MV",
-     22
+     130
     ],
     [
      "FRAUD",
      22
+    ],
+    [
+     "LARCENY FROM MV",
+     21
     ],
     [
      "VANDALISM",
@@ -139,27 +139,27 @@
     ],
     [
      "ALL OTHER OFFENSES",
-     12
+     13
     ]
    ],
    "source": "raleigh_pd",
    "scope": "1 mi radius",
-   "jev_state": "Brier Creek (1 mi radius), last 90 days: 288 reported incidents \u2014 26 against persons, 201 property, 35 society. Most common: Larceny 132, Larceny From Mv 22, Fraud 22, Vandalism 20, All Other Offenses 12. Severity-weighted density 100.59/sq mi."
+   "jev_state": "Brier Creek (1 mi radius), last 90 days: 288 reported incidents \u2014 27 against persons, 198 property, 35 society. Most common: Larceny 130, Fraud 22, Larceny From Mv 21, Vandalism 20, All Other Offenses 13. Severity-weighted density 101.06/sq mi."
   },
   "Southeast Raleigh": {
    "safety_index": 58,
    "weighted_density": 101.22,
    "incidents": 215,
    "by_type": {
-    "CRIMES AGAINST SOCIETY": 40,
     "CRIMES AGAINST PERSONS": 67,
+    "CRIMES AGAINST SOCIETY": 40,
     "UNCLASSIFIED": 44,
     "CRIMES AGAINST PROPERTY": 64
    },
    "top_categories": [
     [
      "SIMPLE ASSAULT",
-     41
+     39
     ],
     [
      "VANDALISM",
@@ -170,43 +170,43 @@
      18
     ],
     [
-     "DRUGS",
-     15
+     "INTIMIDATION",
+     16
     ],
     [
-     "INTIMIDATION",
+     "DRUGS",
      15
     ]
    ],
    "source": "raleigh_pd",
    "scope": "1 mi radius",
-   "jev_state": "Southeast Raleigh (1 mi radius), last 90 days: 215 reported incidents \u2014 67 against persons, 64 property, 40 society. Most common: Simple Assault 41, Vandalism 34, Larceny 18, Drugs 15, Intimidation 15. Severity-weighted density 101.22/sq mi."
+   "jev_state": "Southeast Raleigh (1 mi radius), last 90 days: 215 reported incidents \u2014 67 against persons, 64 property, 40 society. Most common: Simple Assault 39, Vandalism 34, Larceny 18, Intimidation 16, Drugs 15. Severity-weighted density 101.22/sq mi."
   },
   "Cameron Village": {
    "safety_index": 52,
-   "weighted_density": 205.31,
-   "incidents": 548,
+   "weighted_density": 206.98,
+   "incidents": 555,
    "by_type": {
-    "CRIMES AGAINST PROPERTY": 194,
     "CRIMES AGAINST PERSONS": 102,
-    "UNCLASSIFIED": 76,
-    "CRIMES AGAINST SOCIETY": 176
+    "UNCLASSIFIED": 77,
+    "CRIMES AGAINST SOCIETY": 179,
+    "CRIMES AGAINST PROPERTY": 197
    },
    "top_categories": [
     [
      "LARCENY",
-     102
+     103
     ],
     [
      "SIMPLE ASSAULT",
      72
     ],
     [
-     "VANDALISM",
-     47
+     "WEAPONS VIOLATION",
+     49
     ],
     [
-     "WEAPONS VIOLATION",
+     "VANDALISM",
      47
     ],
     [
@@ -216,14 +216,14 @@
    ],
    "source": "raleigh_pd",
    "scope": "1 mi radius",
-   "jev_state": "Cameron Village (1 mi radius), last 90 days: 548 reported incidents \u2014 102 against persons, 194 property, 176 society. Most common: Larceny 102, Simple Assault 72, Vandalism 47, Weapons Violation 47, Drugs 41. Severity-weighted density 205.31/sq mi."
+   "jev_state": "Cameron Village (1 mi radius), last 90 days: 555 reported incidents \u2014 102 against persons, 197 property, 179 society. Most common: Larceny 103, Simple Assault 72, Weapons Violation 49, Vandalism 47, Drugs 41. Severity-weighted density 206.98/sq mi."
   },
   "Downtown Cary": {
-   "safety_index": 81,
-   "weighted_density": 6.84,
-   "incidents": 339,
+   "safety_index": 82,
+   "weighted_density": 6.78,
+   "incidents": 336,
    "by_type": {
-    "CRIMES AGAINST PROPERTY": 248,
+    "CRIMES AGAINST PROPERTY": 245,
     "CRIMES AGAINST PERSONS": 39,
     "CRIMES AGAINST SOCIETY": 52
    },
@@ -251,14 +251,14 @@
    ],
    "source": "cary_pd",
    "scope": "town-wide, 365d avg",
-   "jev_state": "Downtown Cary (town-wide, 365d avg), last 90 days: 339 reported incidents \u2014 39 against persons, 248 property, 52 society. Most common: Larceny - Shoplifting 39, Assault - Simple Physical 26, Vandalism - Damage To Property 21, Fraud - Obtaining Property By False Pretense 18, Larceny - From Motor Vehicle (Forced) 18. Severity-weighted density 6.84/sq mi."
+   "jev_state": "Downtown Cary (town-wide, 365d avg), last 90 days: 336 reported incidents \u2014 39 against persons, 245 property, 52 society. Most common: Larceny - Shoplifting 39, Assault - Simple Physical 26, Vandalism - Damage To Property 21, Fraud - Obtaining Property By False Pretense 18, Larceny - From Motor Vehicle (Forced) 18. Severity-weighted density 6.78/sq mi."
   },
   "West Cary": {
-   "safety_index": 81,
-   "weighted_density": 6.84,
-   "incidents": 339,
+   "safety_index": 82,
+   "weighted_density": 6.78,
+   "incidents": 336,
    "by_type": {
-    "CRIMES AGAINST PROPERTY": 248,
+    "CRIMES AGAINST PROPERTY": 245,
     "CRIMES AGAINST PERSONS": 39,
     "CRIMES AGAINST SOCIETY": 52
    },
@@ -286,7 +286,7 @@
    ],
    "source": "cary_pd",
    "scope": "town-wide, 365d avg",
-   "jev_state": "West Cary (town-wide, 365d avg), last 90 days: 339 reported incidents \u2014 39 against persons, 248 property, 52 society. Most common: Larceny - Shoplifting 39, Assault - Simple Physical 26, Vandalism - Damage To Property 21, Fraud - Obtaining Property By False Pretense 18, Larceny - From Motor Vehicle (Forced) 18. Severity-weighted density 6.84/sq mi."
+   "jev_state": "West Cary (town-wide, 365d avg), last 90 days: 336 reported incidents \u2014 39 against persons, 245 property, 52 society. Most common: Larceny - Shoplifting 39, Assault - Simple Physical 26, Vandalism - Damage To Property 21, Fraud - Obtaining Property By False Pretense 18, Larceny - From Motor Vehicle (Forced) 18. Severity-weighted density 6.78/sq mi."
   }
  }
 }
