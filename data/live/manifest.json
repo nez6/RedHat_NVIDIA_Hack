@@ -1,30 +1,30 @@
 {
- "run_at": "2026-11-29T18:42:28+00:00",
+ "run_at": "2026-11-30T23:25:01+00:00",
  "sources": {
   "fred": {
    "status": "ok",
    "errors": {},
    "warnings": [],
    "series": 5,
-   "secs": 0.72,
+   "secs": 1.85,
    "mortgage_30y": 7.21
   },
   "police": {
-   "raleigh_records": 9244,
+   "raleigh_records": 9200,
    "status": "ok",
    "errors": {},
    "warnings": [
     "no live safety for 10 neighborhoods (baseline used): Apex Peakway, Wake Forest Historic, Durham Downtown, Trinity Park\u2026"
    ],
    "neighborhoods": 8,
-   "secs": 37.23
+   "secs": 43.38
   },
   "environment": {
    "status": "ok",
    "errors": {},
    "warnings": [],
    "neighborhoods": 18,
-   "secs": 121.23
+   "secs": 86.48
   },
   "listings": {
    "status": "ok",

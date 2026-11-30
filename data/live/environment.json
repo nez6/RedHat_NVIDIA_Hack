@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T18:42:28+00:00",
+ "fetched_at": "2026-11-30T23:25:01+00:00",
  "neighborhoods": {
   "Five Points": {
    "flood": {
@@ -7,12 +7,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 39.2,
+   "aqi_30d": 38.5,
    "weather_12m": {
     "heat_days": 39,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 74,
@@ -24,15 +24,15 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 40.9,
+   "aqi_30d": 39.9,
    "weather_12m": {
     "heat_days": 39,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 72,
+   "environment_index": 73,
    "source": "fema_nfhl+open_meteo"
   },
   "North Hills": {
@@ -41,12 +41,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 39.2,
+   "aqi_30d": 38.5,
    "weather_12m": {
     "heat_days": 34,
     "heavy_rain_days": 2,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 74,
@@ -58,12 +58,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 39.2,
+   "aqi_30d": 38.5,
    "weather_12m": {
     "heat_days": 43,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 74,
@@ -75,15 +75,15 @@
     "subtype": "FLOODWAY",
     "sfha": true
    },
-   "aqi_30d": 35.1,
+   "aqi_30d": 34.4,
    "weather_12m": {
     "heat_days": 34,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 37,
+   "environment_index": 38,
    "source": "fema_nfhl+open_meteo"
   },
   "Cameron Village": {
@@ -92,15 +92,15 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 40.9,
+   "aqi_30d": 39.9,
    "weather_12m": {
     "heat_days": 39,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 72,
+   "environment_index": 73,
    "source": "fema_nfhl+open_meteo"
   },
   "Downtown Cary": {
@@ -109,15 +109,15 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 40.9,
+   "aqi_30d": 39.9,
    "weather_12m": {
     "heat_days": 36,
     "heavy_rain_days": 2,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 72,
+   "environment_index": 73,
    "source": "fema_nfhl+open_meteo"
   },
   "West Cary": {
@@ -126,15 +126,15 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 40.9,
+   "aqi_30d": 39.9,
    "weather_12m": {
     "heat_days": 32,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 74,
+   "environment_index": 75,
    "source": "fema_nfhl+open_meteo"
   },
   "Apex Peakway": {
@@ -143,15 +143,15 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 40.9,
+   "aqi_30d": 39.9,
    "weather_12m": {
     "heat_days": 31,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 75,
+   "environment_index": 76,
    "source": "fema_nfhl+open_meteo"
   },
   "Wake Forest Historic": {
@@ -160,12 +160,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 34.0,
+   "aqi_30d": 33.2,
    "weather_12m": {
     "heat_days": 23,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 84,
@@ -177,12 +177,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 39.2,
+   "aqi_30d": 38.5,
    "weather_12m": {
     "heat_days": 42,
     "heavy_rain_days": 2,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 74,
@@ -194,12 +194,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 39.2,
+   "aqi_30d": 38.5,
    "weather_12m": {
     "heat_days": 42,
     "heavy_rain_days": 2,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 74,
@@ -211,12 +211,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 39.2,
+   "aqi_30d": 38.5,
    "weather_12m": {
     "heat_days": 41,
     "heavy_rain_days": 0,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 74,
@@ -228,12 +228,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 35.4,
+   "aqi_30d": 34.7,
    "weather_12m": {
     "heat_days": 35,
     "heavy_rain_days": 0,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 79,
@@ -245,12 +245,12 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 35.4,
+   "aqi_30d": 34.7,
    "weather_12m": {
     "heat_days": 33,
     "heavy_rain_days": 0,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 80,
@@ -262,15 +262,15 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 40.9,
+   "aqi_30d": 39.9,
    "weather_12m": {
     "heat_days": 38,
     "heavy_rain_days": 2,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 72,
+   "environment_index": 73,
    "source": "fema_nfhl+open_meteo"
   },
   "Garner": {
@@ -279,15 +279,15 @@
     "subtype": "AREA OF MINIMAL FLOOD HAZARD",
     "sfha": false
    },
-   "aqi_30d": 40.9,
+   "aqi_30d": 39.9,
    "weather_12m": {
     "heat_days": 33,
     "heavy_rain_days": 2,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
-   "environment_index": 72,
+   "environment_index": 73,
    "source": "fema_nfhl+open_meteo"
   },
   "Morrisville": {
@@ -296,12 +296,12 @@
     "subtype": null,
     "sfha": true
    },
-   "aqi_30d": 39.2,
+   "aqi_30d": 38.5,
    "weather_12m": {
     "heat_days": 41,
     "heavy_rain_days": 1,
     "high_wind_days": 0,
-    "window": "2025-11-26..2026-11-26",
+    "window": "2025-11-27..2026-11-27",
     "source": "NOAA ACIS PRISM grid (wind not available; counted as 0)"
    },
    "environment_index": 34,
